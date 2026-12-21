@@ -21,7 +21,7 @@ snow = ''.join(
 rep('<title>その「ありがとう」にうなぎを添えて｜', '<title>クリスマスにうなぎ♪ 当日でも贈れるソーシャルギフト｜')
 rep('<meta name="description" content="住所を聞かなくても、LINEやメールで贈れる楽天ソーシャルギフト。お年賀や帰省のかわりに、誕生日やお世話になった方へ。',
     '<meta name="description" content="クリスマス当日でも、LINEやメールで贈れる楽天ソーシャルギフト。住所を聞かずに、家族や大切な人へ国産うなぎを。')
-rep('<link rel="stylesheet" href="style.css?v=', '<link rel="stylesheet" href="xmas.css?v=20261221x">\n<link rel="stylesheet" href="style.css?v=')
+rep('<link rel="stylesheet" href="style.css?v=', '<link rel="stylesheet" href="xmas.css?v=20261221y">\n<link rel="stylesheet" href="style.css?v=')
 # xmas.css は style.css の後で効かせたいので順番を入れ替える
 t = re.sub(r'(<link rel="stylesheet" href="xmas.css\?v=\w+">)\n(<link rel="stylesheet" href="style.css\?v=\w+">)', r'\2\n\1', t)
 rep('<body>', '<body class="xmas">')
@@ -32,7 +32,7 @@ t = t[:fv_s] + '''  <header class="fv">
     <div class="snow" aria-hidden="true">''' + snow + '''</div>
     <p class="fv__status" id="xmasStatus">LINEやメールで贈れるソーシャルギフト</p>
     <p class="fv__bubble">クリスマス当日でも贈れる</p>
-    <h1 class="fv__h">クリスマスに<span class="nw">うなぎ♪</span></h1>
+    <h1 class="fv__h">クリスマスにうなぎ♪</h1>
     <p class="fv__sub">住所を聞かずに、LINEやメールで贈れます</p>
     <div class="fv__don"><img src="images/fv-don.png" width="700" height="520" alt="国産うなぎのうな丼"></div>
   </header>''' + t[fv_e:]
@@ -59,7 +59,7 @@ window.SG_CHATS = [
   if (!el) return;
   var now = new Date(Date.now() + 9 * 3600000);
   var m = now.getUTCMonth() + 1, d = now.getUTCDate();
-  if (m === 12 && d < 24) el.textContent = 'クリスマスまで あと' + (25 - d) + '日';
+  if (m === 12 && d < 24) el.textContent = 'クリスマスまであと' + (25 - d) + '日';
   else if (m === 12 && d === 24) el.textContent = '今夜はクリスマスイブ';
   else if (m === 12 && d === 25) el.textContent = '今日はクリスマス';
   else el.textContent = '年末年始のごあいさつにも';

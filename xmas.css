@@ -14,8 +14,9 @@ body.xmas{
 /* FV: 深緑の夜に金の光と雪 */
 .xmas .fv{padding:34px 20px 0;background:radial-gradient(120% 60% at 50% 0%,#2f7458 0%,#1d5340 45%,#173f31 100%);color:var(--white)}
 .xmas .fv__status{display:inline-block;padding:4px 18px;border-top:1px solid var(--gold);border-bottom:1px solid var(--gold);color:var(--gold);font-size:min(4.4vw,19px);font-weight:500;letter-spacing:.12em}
-.xmas .fv__bubble{margin-top:22px;font-size:min(6.6vw,40px);background:var(--shu)}
-.xmas .fv__h{margin-top:24px;font-size:min(11vw,58px);line-height:1.3;color:var(--white);letter-spacing:.06em}
+/* 吹き出しは画面幅いっぱいにしない・字間の余りで左に寄らないよう字間0 */
+.xmas .fv__bubble{margin-top:20px;padding:12px 22px;max-width:calc(100% - 16px);font-size:min(6vw,38px);letter-spacing:0;background:var(--shu)}
+.xmas .fv__h{margin-top:24px;font-size:min(9vw,56px);line-height:1.3;color:var(--white);letter-spacing:0;white-space:nowrap}
 .xmas .fv__sub{margin-top:10px;font-size:min(4.4vw,19px);font-weight:500;color:#f4efe2}
 .xmas .fv__don{margin-top:14px}
 .xmas .fv__don::before{background:var(--shu);border-color:var(--gold)}
