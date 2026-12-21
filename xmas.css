@@ -35,15 +35,48 @@ body.xmas{
 .xmas .confetti i:nth-child(4n+3){background:#2c6a4f}
 .xmas .confetti i:nth-child(4n){background:#c9d8cf}
 
-/* 本文まわり: 生成りに淡い雪の結晶と金の星 */
-.xmas .page,.xmas .chatdemo,.xmas .sec,.xmas .notes{background:var(--cream) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120' viewBox='0 0 120 120'%3E%3Cg fill='none' stroke='%232c6a4f' stroke-opacity='.13' stroke-width='1.4' stroke-linecap='round'%3E%3Cpath d='M30 20v16M22 28h16M24.5 22.5l11 11M35.5 22.5l-11 11'/%3E%3Cpath d='M90 78v12M84 84h12M85.8 79.8l8.4 8.4M94.2 79.8l-8.4 8.4'/%3E%3C/g%3E%3Cpath fill='%23c9a54a' fill-opacity='.35' d='M88 22l1.5 4.5L94 28l-4.5 1.5L88 34l-1.5-4.5L82 28l4.5-1.5zM26 92l1.2 3.6 3.6 1.2-3.6 1.2L26 101.6l-1.2-3.6-3.6-1.2 3.6-1.2z'/%3E%3C/svg%3E")}
-.xmas .event{background:var(--shu) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='90' height='90' viewBox='0 0 90 90'%3E%3Cg fill='%23fff' fill-opacity='.18'%3E%3Ccircle cx='12' cy='14' r='2'/%3E%3Ccircle cx='60' cy='30' r='1.5'/%3E%3Ccircle cx='34' cy='62' r='2.2'/%3E%3Ccircle cx='80' cy='76' r='1.4'/%3E%3C/g%3E%3C/svg%3E")}
-.xmas .sec+.sec,.xmas .chatdemo+.sec{border-top:0;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120' viewBox='0 0 120 120'%3E%3Cg fill='none' stroke='%232c6a4f' stroke-opacity='.13' stroke-width='1.4' stroke-linecap='round'%3E%3Cpath d='M30 20v16M22 28h16M24.5 22.5l11 11M35.5 22.5l-11 11'/%3E%3Cpath d='M90 78v12M84 84h12M85.8 79.8l8.4 8.4M94.2 79.8l-8.4 8.4'/%3E%3C/g%3E%3Cpath fill='%23c9a54a' fill-opacity='.35' d='M88 22l1.5 4.5L94 28l-4.5 1.5L88 34l-1.5-4.5L82 28l4.5-1.5zM26 92l1.2 3.6 3.6 1.2-3.6 1.2L26 101.6l-1.2-3.6-3.6-1.2 3.6-1.2z'/%3E%3C/svg%3E"),linear-gradient(90deg,var(--shu) 0 33%,var(--gold) 33% 67%,#2c6a4f 67%);background-size:auto,100% 3px;background-repeat:repeat,no-repeat}
-.xmas .tier__who{color:var(--kin)}
-.xmas .scene__bubbles li:nth-child(2),.xmas .msg-me,.xmas .typing{background:#dcebe2}
-.xmas .rail__panel{background:#173f31;border-color:#e6c36a66}
+/* 本文: FV(緑)→帯(赤)→トーク(緑)→住所(赤)→商品(緑)→500pt(赤)→贈り方(緑)→締め(赤)→注意(緑)の順に交互 */
+body.xmas{--xg:#1d5240;--xr:#c4202f}
+.xmas .page{background:var(--xg)}
+.xmas .chatdemo,.xmas .items,.xmas .how,.xmas .notes{background:var(--xg) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120' viewBox='0 0 120 120'%3E%3Cg fill='none' stroke='%23fff' stroke-opacity='.14' stroke-width='1.4' stroke-linecap='round'%3E%3Cpath d='M30 20v16M22 28h16M24.5 22.5l11 11M35.5 22.5l-11 11'/%3E%3Cpath d='M90 78v12M84 84h12M85.8 79.8l8.4 8.4M94.2 79.8l-8.4 8.4'/%3E%3C/g%3E%3Cpath fill='%23e6c36a' fill-opacity='.45' d='M88 22l1.5 4.5L94 28l-4.5 1.5L88 34l-1.5-4.5L82 28l4.5-1.5zM26 92l1.2 3.6 3.6 1.2-3.6 1.2L26 101.6l-1.2-3.6-3.6-1.2 3.6-1.2z'/%3E%3C/svg%3E")}
+.xmas .scene,.xmas .point,.xmas .sec.close{background:var(--xr) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120' viewBox='0 0 120 120'%3E%3Cg fill='none' stroke='%23fff' stroke-opacity='.14' stroke-width='1.4' stroke-linecap='round'%3E%3Cpath d='M30 20v16M22 28h16M24.5 22.5l11 11M35.5 22.5l-11 11'/%3E%3Cpath d='M90 78v12M84 84h12M85.8 79.8l8.4 8.4M94.2 79.8l-8.4 8.4'/%3E%3C/g%3E%3Cpath fill='%23e6c36a' fill-opacity='.45' d='M88 22l1.5 4.5L94 28l-4.5 1.5L88 34l-1.5-4.5L82 28l4.5-1.5zM26 92l1.2 3.6 3.6 1.2-3.6 1.2L26 101.6l-1.2-3.6-3.6-1.2 3.6-1.2z'/%3E%3C/svg%3E")}
+.xmas .event{background:var(--xr) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120' viewBox='0 0 120 120'%3E%3Cg fill='none' stroke='%23fff' stroke-opacity='.14' stroke-width='1.4' stroke-linecap='round'%3E%3Cpath d='M30 20v16M22 28h16M24.5 22.5l11 11M35.5 22.5l-11 11'/%3E%3Cpath d='M90 78v12M84 84h12M85.8 79.8l8.4 8.4M94.2 79.8l-8.4 8.4'/%3E%3C/g%3E%3Cpath fill='%23e6c36a' fill-opacity='.45' d='M88 22l1.5 4.5L94 28l-4.5 1.5L88 34l-1.5-4.5L82 28l4.5-1.5zM26 92l1.2 3.6 3.6 1.2-3.6 1.2L26 101.6l-1.2-3.6-3.6-1.2 3.6-1.2z'/%3E%3C/svg%3E")}
+.xmas .sec+.sec,.xmas .chatdemo+.sec{border-top:0}
 
-/* 締めは深緑の夜 */
-.xmas .sec.close{background:radial-gradient(120% 80% at 50% 0%,#2f7458,#173f31)}
+/* 色地の上の文字は白、前置きは金 */
+.xmas .chatdemo,.xmas .sec,.xmas .notes{color:var(--white)}
+.xmas .sec h2,.xmas .notes h2,.xmas .tier__h{color:var(--white)}
+.xmas .pre,.xmas .tier__who{color:var(--gold)}
+.xmas .tier__h b{color:var(--gold)}
+.xmas .tier__sub,.xmas .fv__note,.xmas .notes li{color:#ffffffd9}
+.xmas .notes a,.xmas .text-link{color:var(--white)}
+
+/* トーク演出 */
+.xmas .scene__bubbles li{color:var(--ink);border-color:transparent}
+.xmas .scene__bubbles li:nth-child(2),.xmas .msg-me,.xmas .typing{background:#dcebe2}
+.xmas .confetti i:nth-child(4n+3){background:#fff}
+.xmas .phone{color:var(--ink)}
+
+/* 商品は白いカードに */
+.xmas .card__name{letter-spacing:0}
+.xmas .card{padding:6px 6px 14px;border-radius:12px;background:var(--white);color:var(--ink)}
+.xmas .card__who{color:var(--xr)}
+.xmas .tiernav a{border-color:transparent}
+.xmas .items>.btn{background:var(--white);color:var(--xg)}
+
+/* 500ポイント */
+.xmas .point__big{color:var(--gold)}
+.xmas .cond,.xmas .cond li{border-color:#ffffff4d}
+.xmas .cond span{color:#ffffffd9}
+.xmas .point .btn--shu{background:var(--white);color:var(--xr)}
+
+/* 贈り方 */
+.xmas .steps li{color:var(--ink);box-shadow:none}
+.xmas .steps li+li::before{border-top-color:var(--gold)}
+.xmas .steps__no{color:var(--xr)}
+
+/* 締め */
+.xmas .close .btn{color:var(--xr)}
+.xmas .rail__panel{background:#173f31;border-color:#e6c36a66}
 
 @media (prefers-reduced-motion:reduce){.snow{display:none}}

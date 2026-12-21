@@ -21,7 +21,7 @@ snow = ''.join(
 rep('<title>その「ありがとう」にうなぎを添えて｜', '<title>クリスマスにうなぎ♪ 当日でも贈れるソーシャルギフト｜')
 rep('<meta name="description" content="住所を聞かなくても、LINEやメールで贈れる楽天ソーシャルギフト。お年賀や帰省のかわりに、誕生日やお世話になった方へ。',
     '<meta name="description" content="クリスマス当日でも、LINEやメールで贈れる楽天ソーシャルギフト。住所を聞かずに、家族や大切な人へ国産うなぎを。')
-rep('<link rel="stylesheet" href="style.css?v=', '<link rel="stylesheet" href="xmas.css?v=20261221y">\n<link rel="stylesheet" href="style.css?v=')
+rep('<link rel="stylesheet" href="style.css?v=', '<link rel="stylesheet" href="xmas.css?v=20261221z2">\n<link rel="stylesheet" href="style.css?v=')
 # xmas.css は style.css の後で効かせたいので順番を入れ替える
 t = re.sub(r'(<link rel="stylesheet" href="xmas.css\?v=\w+">)\n(<link rel="stylesheet" href="style.css\?v=\w+">)', r'\2\n\1', t)
 rep('<body>', '<body class="xmas">')
@@ -44,7 +44,7 @@ rep('<p class="pre">住所、聞きにくくないですか？</p>\n    <h2>お�
 rep('<li class="reveal">今年もお世話になりました</li>\n      <li class="reveal">お誕生日おめでとう！</li>\n      <li class="reveal">今年は帰れなくてごめんね</li>',
     '<li class="reveal">メリークリスマス！</li>\n      <li class="reveal">今年もありがとう</li>\n      <li class="reveal">ごちそうにどうぞ</li>')
 rep('ソーシャルギフトなら、届け先は受け取る方がご自身で入力します。リンクを送るだけで、うなぎがお家に届きます。',
-    'ソーシャルギフトは、リンクを送った日が「贈った日」。届け先は受け取る方が入力し、そのあとに発送します。お届けはあとからでも、気持ちはクリスマス当日に届きます。')
+    'ソーシャルギフトは、リンクを送った日が「贈った日」。届け先は受け取る方が入力し、そのあとに発送します。お届けはあとからでも、気持ちはクリスマス当日に。')
 rep('<h2>「ありがとう」を<br>うなぎにのせて</h2>', '<h2>メリークリスマスを<br>うなぎにのせて</h2>')
 rep('<li>受け取り期限までに', '<li>クリスマス当日のお届けではありません。受け取る方が住所を入力したあと、商品ごとの発送日に出荷します。</li>\n      <li>受け取り期限までに')
 
