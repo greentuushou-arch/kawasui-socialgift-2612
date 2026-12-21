@@ -1,0 +1,245 @@
+/* うなぎ屋かわすい ソーシャルギフト特集
+   家具のソムリエ楽天版(680pxカラム＋PCの両脇)の型を、かわすいの朱×焦げ茶×金と青海波に。
+   文字は Noto Sans JP(400/500/700) ＋ 数字 Jost。 */
+:root{
+  --cw:680px;
+  --cream:#f8efe3;
+  --ink:#2b1f1c;
+  --sub:#5e504b;
+  --line:#e6d8ca;
+  --shu:#b0241c;
+  --shu-d:#8e1a14;
+  --deep:#3a0d09;
+  --gold:#e9c45a;
+  --kin:#9a7a43;
+  --white:#fff;
+  --ease:cubic-bezier(.2,.8,.2,1);
+  --wave:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='40' viewBox='0 0 80 40'%3E%3Cg fill='%23b0241c' stroke='%23ffffff' stroke-opacity='.055' stroke-width='3.4'%3E%3Ccircle cx='-40' cy='20' r='38'/%3E%3Ccircle cx='-40' cy='20' r='29.5'/%3E%3Ccircle cx='-40' cy='20' r='21'/%3E%3Ccircle cx='-40' cy='20' r='12.5'/%3E%3Ccircle cx='-40' cy='20' r='4'/%3E%3Ccircle cx='40' cy='20' r='38'/%3E%3Ccircle cx='40' cy='20' r='29.5'/%3E%3Ccircle cx='40' cy='20' r='21'/%3E%3Ccircle cx='40' cy='20' r='12.5'/%3E%3Ccircle cx='40' cy='20' r='4'/%3E%3Ccircle cx='120' cy='20' r='38'/%3E%3Ccircle cx='120' cy='20' r='29.5'/%3E%3Ccircle cx='120' cy='20' r='21'/%3E%3Ccircle cx='120' cy='20' r='12.5'/%3E%3Ccircle cx='120' cy='20' r='4'/%3E%3Ccircle cx='0' cy='40' r='38'/%3E%3Ccircle cx='0' cy='40' r='29.5'/%3E%3Ccircle cx='0' cy='40' r='21'/%3E%3Ccircle cx='0' cy='40' r='12.5'/%3E%3Ccircle cx='0' cy='40' r='4'/%3E%3Ccircle cx='80' cy='40' r='38'/%3E%3Ccircle cx='80' cy='40' r='29.5'/%3E%3Ccircle cx='80' cy='40' r='21'/%3E%3Ccircle cx='80' cy='40' r='12.5'/%3E%3Ccircle cx='80' cy='40' r='4'/%3E%3Ccircle cx='-40' cy='60' r='38'/%3E%3Ccircle cx='-40' cy='60' r='29.5'/%3E%3Ccircle cx='-40' cy='60' r='21'/%3E%3Ccircle cx='-40' cy='60' r='12.5'/%3E%3Ccircle cx='-40' cy='60' r='4'/%3E%3Ccircle cx='40' cy='60' r='38'/%3E%3Ccircle cx='40' cy='60' r='29.5'/%3E%3Ccircle cx='40' cy='60' r='21'/%3E%3Ccircle cx='40' cy='60' r='12.5'/%3E%3Ccircle cx='40' cy='60' r='4'/%3E%3Ccircle cx='120' cy='60' r='38'/%3E%3Ccircle cx='120' cy='60' r='29.5'/%3E%3Ccircle cx='120' cy='60' r='21'/%3E%3Ccircle cx='120' cy='60' r='12.5'/%3E%3Ccircle cx='120' cy='60' r='4'/%3E%3C/g%3E%3C/svg%3E") 0 0/64px 32px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{
+  font-family:"Noto Sans JP","Hiragino Kaku Gothic ProN",Meiryo,sans-serif;
+  font-size:17px;line-height:1.8;font-weight:400;color:var(--ink);letter-spacing:.03em;
+  font-feature-settings:"palt";
+  background:var(--shu) var(--wave);
+  background-attachment:fixed;
+}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit;text-decoration:none}
+ul,ol{list-style:none}
+h1,h2,h3{font-weight:700;line-height:1.45;color:var(--deep)}
+.en{font-family:"Jost",sans-serif;font-weight:500}
+.nw{white-space:nowrap}
+
+/* カラム */
+.page{max-width:var(--cw);margin:0 auto;background:var(--cream);min-height:100vh;overflow:hidden;overflow:clip;box-shadow:0 0 48px #0005}
+.sec{padding:56px 20px;text-align:center}
+.sec+.sec{border-top:1px solid var(--line)}
+.pre{font-size:15px;font-weight:500;color:var(--shu);letter-spacing:.12em}
+.sec h2{margin-top:6px;font-size:min(7.6vw,34px)}
+
+/* ボタン */
+.btn{display:flex;align-items:center;justify-content:center;width:100%;max-width:400px;min-height:60px;margin:28px auto 0;padding:12px 20px;border-radius:999px;font-size:18px;font-weight:700;line-height:1.3;transition:transform .2s var(--ease),opacity .2s}
+.btn:hover{transform:translateY(-2px);opacity:.92}
+.btn--shu{background:var(--shu);color:var(--white)}
+.btn--deep{background:var(--deep);color:var(--white)}
+.btn--white{background:var(--white);color:var(--shu)}
+
+/* 上の帯 */
+.topbar{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px 20px;background:var(--white);border-bottom:1px solid var(--line)}
+.topbar__shop{display:block;line-height:0}
+.topbar__shop img{display:block;width:auto;height:30px}
+.topbar__link{padding:5px 14px;border:1px solid var(--ink);border-radius:999px;font-weight:500;font-size:14px;white-space:nowrap}
+
+/* キャンペーン帯 */
+.event{position:relative;margin-top:-1px;padding:8px 20px 40px;background:var(--shu);color:var(--white);text-align:center}
+.event__name{font-size:min(8.2vw,48px);font-weight:700;line-height:1.35;letter-spacing:.02em;white-space:nowrap}
+.event__pt{display:flex;align-items:center;justify-content:center;gap:.04em;margin-top:6px;white-space:nowrap;line-height:1}
+.event__lead{margin-top:14px;font-size:min(5.6vw,26px);font-weight:700;line-height:1.4}
+.wakaba{display:inline-block;width:.88em;height:1.05em;margin-right:.3em;vertical-align:-.16em}
+.event__pt b{font-size:min(28vw,150px);font-weight:500;color:var(--gold);letter-spacing:-.01em}
+.event__unit{font-size:min(8vw,46px);font-weight:700;line-height:1.15;text-align:left;margin-left:.15em}
+.event__date{margin-top:10px;font-size:17px;font-weight:700}
+.event__cd{display:flex;align-items:baseline;justify-content:center;gap:.12em;width:fit-content;margin:8px auto 0;padding:3px 14px;border-radius:6px;background:var(--white);color:var(--ink);font-size:15px;font-weight:700;white-space:nowrap}
+.event__cd:empty{display:none}
+.cd-label{margin-right:.5em}
+[data-cd] b{min-width:1.3em;text-align:center;font-family:"Jost",sans-serif;font-weight:600;font-size:23px;line-height:1.2;color:var(--shu);font-variant-numeric:tabular-nums}
+.event__btn{display:inline-flex;align-items:center;justify-content:center;width:100%;max-width:400px;min-height:60px;margin-top:18px;padding:0 34px;border-radius:999px;background:var(--white);color:var(--shu);font-size:18px;font-weight:700}
+
+/* FV */
+.chatdemo{padding:40px 20px 0;text-align:center}
+.chatdemo+.sec{border-top:1px solid var(--line)}
+.fv__lead{margin-top:0;font-size:17px;font-weight:500}
+.fv__stage{position:relative;height:440px;margin:26px -20px 0;overflow:hidden}
+.fv__note{font-size:14px;color:var(--sub)}
+.phone{position:absolute;left:50%;top:30px;width:270px;height:500px;margin-left:-135px;
+  background:var(--white);border:8px solid var(--ink);border-bottom:0;border-radius:34px 34px 0 0;overflow:hidden;text-align:left}
+.phone__head{padding:12px 16px 8px;text-align:center;font-size:15px;font-weight:500;border-bottom:1px solid #eee}
+.phone__chat{display:flex;flex-direction:column;gap:9px;height:calc(100% - 46px);padding:12px 10px;background:#f4f1ea}
+.msg{max-width:90%;padding:8px 12px;border-radius:14px;font-size:15px;line-height:1.5;animation:msgIn .4s var(--ease) both}
+.msg-me{align-self:flex-end;background:#f6dfb4;border-bottom-right-radius:4px}
+.msg-you{align-self:flex-start;background:var(--white);border-bottom-left-radius:4px}
+.msg-gift{align-self:flex-end;width:176px;padding:7px;background:var(--white);border-radius:14px;border-bottom-right-radius:4px;animation:msgIn .4s var(--ease) both}
+.msg-gift img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:9px}
+.msg-gift p{margin-top:5px;font-size:14px;font-weight:500;line-height:1.4}
+.msg-gift span{display:block;margin-top:5px;padding:4px 0;border-radius:6px;background:var(--shu);color:var(--white);font-size:14px;font-weight:500;text-align:center}
+.typing{align-self:flex-end;display:flex;gap:4px;padding:11px 13px;background:#f6dfb4;border-radius:14px}
+.typing i{width:6px;height:6px;border-radius:50%;background:var(--ink);opacity:.5;animation:dot 1s infinite}
+.typing i:nth-child(2){animation-delay:.15s}
+.typing i:nth-child(3){animation-delay:.3s}
+@keyframes msgIn{from{opacity:0;transform:translateY(10px) scale(.96)}to{opacity:1;transform:none}}
+@keyframes dot{0%,60%,100%{transform:none}30%{transform:translateY(-4px)}}
+
+/* FV(HTML) */
+.fv{position:relative;padding:44px 20px 0;background:linear-gradient(180deg,var(--deep) 0%,var(--shu-d) 55%,var(--shu) 100%);color:var(--white);text-align:center;overflow:hidden}
+.fv::before{content:"";position:absolute;inset:auto 0 0;height:60%;background:var(--wave);opacity:.5;-webkit-mask:linear-gradient(transparent,#000 60%);mask:linear-gradient(transparent,#000 60%)}
+.fv>*{position:relative}
+.fv__pre{font-size:min(4.4vw,19px);font-weight:500;letter-spacing:.08em}
+.fv__sg{display:block;margin-top:2px;color:var(--gold);font-size:min(6vw,26px);font-weight:700;letter-spacing:.14em}
+.fv__h{margin-top:18px;font-size:min(8.6vw,46px);font-weight:700;line-height:1.45;letter-spacing:.04em;color:var(--white)}
+.fv__scenes{display:flex;justify-content:center;flex-wrap:wrap;gap:6px 12px;margin-top:16px;font-size:min(4.2vw,19px);font-weight:500}
+.fv__scenes li{display:flex;align-items:center;gap:.4em}
+.fv__scenes li::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--gold)}
+.fv__don{width:min(92%,560px);margin:14px auto 0}
+.fv__don img{width:100%}
+
+/* 予算の入口 */
+.tiernav{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:22px}
+.tiernav a{display:flex;flex-direction:column;align-items:center;justify-content:center;padding:10px 2px;white-space:nowrap;border:1px solid var(--shu);border-radius:10px;background:var(--white);color:var(--shu);font-size:min(3.9vw,16px);font-weight:700;line-height:1.3;transition:background .2s,color .2s}
+.tiernav a:hover{background:var(--shu);color:var(--white)}
+.tiernav b{font-size:1.3em;font-weight:500}
+.tiernav small{font-size:14px;font-weight:500}
+.tier{margin-top:52px;scroll-margin-top:60px}
+.tier__who{font-size:15px;font-weight:500;color:var(--kin);letter-spacing:.1em}
+.tier__h{margin-top:2px;font-size:min(7vw,32px);color:var(--deep);white-space:nowrap}
+.tier__h b{font-size:1.25em;font-weight:500;color:var(--shu)}
+.tier__sub{margin-top:4px;font-size:16px;color:var(--sub)}
+.items>.btn{margin-top:44px}
+
+/* 住所を聞かなくていい */
+.scene__bubbles{display:flex;flex-direction:column;align-items:center;gap:12px;margin-top:24px}
+.scene__bubbles li{padding:10px 22px;border-radius:999px;background:var(--white);border:1px solid var(--line);font-size:min(5vw,21px);font-weight:500;white-space:nowrap}
+.scene__bubbles li:nth-child(2){background:#f6dfb4}
+.scene__text{margin-top:22px}
+
+/* 商品 */
+.items__lead{margin-top:10px}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:26px 12px;margin-top:28px}
+.card{display:flex;flex-direction:column;text-align:center;min-width:0}
+.card__img{overflow:hidden;border-radius:8px;background:var(--white)}
+.card__img img{width:100%;aspect-ratio:1;object-fit:cover;transition:transform .5s var(--ease)}
+.card:hover .card__img img{transform:scale(1.04)}
+.card__who{margin-top:10px;font-size:14px;font-weight:500;color:var(--shu)}
+.card__name{margin-top:2px;font-size:16px;font-weight:500;line-height:1.5;word-break:auto-phrase;text-wrap:balance}
+.card__price{margin-top:auto;padding-top:6px;font-size:16px;font-weight:500;line-height:1.2;white-space:nowrap}
+.card__price b{font-family:"Jost",sans-serif;font-weight:500;font-size:28px;color:var(--shu)}
+.card__price small{font-size:14px;margin-left:.1em}
+.card__ask{margin-top:auto;padding-top:6px;font-size:14px;font-weight:500;color:var(--sub)}
+
+/* 500ポイント */
+.point h2{font-size:min(6.6vw,30px)}
+.point__big{display:flex;align-items:center;justify-content:center;gap:.04em;color:var(--shu);line-height:1;white-space:nowrap}
+.point__big b{font-size:min(28vw,150px)}
+.point__big span{margin-left:.15em;font-size:min(8vw,46px);font-weight:700;line-height:1.15;text-align:left}
+.point__lead{margin-top:10px;font-size:17px;font-weight:500}
+.cond{margin-top:24px;border-top:1px solid var(--line)}
+.cond li{padding:14px 0;border-bottom:1px solid var(--line)}
+.cond b{display:block;font-size:18px;font-weight:700}
+.cond span{display:block;font-size:15px;color:var(--sub)}
+
+/* 贈り方 */
+.steps{max-width:520px;margin:28px auto 0;text-align:left}
+.steps li{display:flex;align-items:center;gap:18px;padding:20px 22px;background:var(--white);border-radius:14px;box-shadow:0 2px 10px #3a0d0914}
+.steps li+li{position:relative;margin-top:34px}
+.steps li+li::before{content:"";position:absolute;left:50%;top:-24px;margin-left:-10px;border-top:13px solid var(--shu);border-left:10px solid transparent;border-right:10px solid transparent}
+.steps__ic{flex:none;display:grid;place-items:center;width:64px;height:64px;border-radius:50%;background:var(--deep);color:var(--white)}
+.steps__ic svg{width:34px;height:34px}
+.steps__no{display:block;font-family:"Jost",sans-serif;font-size:14px;font-weight:600;letter-spacing:.12em;color:var(--shu);line-height:1.2}
+.steps b{display:block;margin-top:2px;font-size:19px;font-weight:700;line-height:1.4;color:var(--deep)}
+.steps p{margin-top:4px;font-size:15.5px;line-height:1.65}
+.text-link{display:inline-block;margin-top:18px;font-size:16px;font-weight:500;color:var(--shu-d);text-decoration:underline;text-underline-offset:3px}
+
+/* 締め */
+.close{background:var(--deep);color:var(--white)}
+.close h2{font-size:min(7.2vw,32px);color:var(--white)}
+.close p{margin-top:10px;font-size:17px;font-weight:500}
+.close .btn{margin-top:22px;color:var(--deep)}
+
+/* 注意 */
+.notes{padding:44px 20px;background:var(--white)}
+.notes h2{font-size:18px;text-align:center}
+.notes ul{margin-top:12px}
+.notes li{position:relative;padding-left:1em;margin-bottom:6px;font-size:14px;line-height:1.75;color:var(--sub)}
+.notes li::before{content:"※";position:absolute;left:0}
+.notes a{text-decoration:underline}
+.foot{padding:26px 20px 100px;text-align:center;font-size:15px;font-weight:700;letter-spacing:.12em;background:var(--white);border-top:1px solid var(--line)}
+
+/* スマホ追従 */
+.float-cta{position:fixed;left:12px;right:12px;bottom:12px;z-index:20;display:flex;align-items:center;justify-content:center;min-height:56px;border-radius:999px;background:var(--shu);color:var(--white);font-size:18px;font-weight:700;transform:translateY(90px);transition:transform .35s var(--ease)}
+.float-cta.show{transform:none}
+
+/* スクロール表示 */
+.js .reveal{opacity:0;transform:translateY(16px);transition:opacity .6s var(--ease),transform .6s var(--ease)}
+.js .reveal.in{opacity:1;transform:none}
+
+/* PCの両脇(カラムの外)。ノートPCの100%表示(画面幅1100〜1280px前後)でも出るよう、
+   1080px以上で小さめに出し、1360px以上で大きくする */
+.rail{display:none}
+@media (max-width:1079px){
+  .topbar{position:sticky;top:0;z-index:30}
+}
+@media (min-width:1080px){
+  .rail{display:block;position:fixed;top:50%;transform:translateY(-50%);width:calc((100vw - var(--cw))/2);padding:0 14px;color:var(--white);text-align:center}
+  .rail>*{max-width:260px;margin-left:auto;margin-right:auto}
+  .rail--l{left:0}
+  .rail--r{right:0}
+  .rail__panel{padding:20px 14px;border-radius:10px;background:var(--deep);border:1px solid #e9c45a55}
+  .rail__panel>*{max-width:none}
+  .rail__shop{font-weight:700;font-size:15px;letter-spacing:.1em}
+  .rail__t{margin-top:4px;font-size:17px;font-weight:700;line-height:1.4}
+  .rail__t em{display:block;font-style:normal;font-size:19px;white-space:nowrap}
+  .rail__d{margin-top:4px;font-size:14px;font-weight:500}
+  .rail__nav{display:flex;flex-direction:column;margin-top:12px;border-top:1px solid #fff6}
+  .rail__nav a{padding:8px 0;border-bottom:1px solid #fff6;font-size:15px;font-weight:500;transition:opacity .2s}
+  .rail__nav a:hover{opacity:.7}
+  .rail__box{padding:16px 12px;border-radius:10px;background:var(--cream);color:var(--ink);box-shadow:0 4px 18px #3c495e26}
+  .rail__box+.rail__box{margin-top:12px}
+  .rail__lt{font-size:15px;font-weight:700;line-height:1.5}
+  .rail__pt{color:var(--shu);font-size:18px;font-weight:700;line-height:1;white-space:nowrap}
+  .rail__pt b{font-size:42px}
+  .rail__cd{display:block;margin-top:8px;font-size:14px;font-weight:500;color:var(--sub);line-height:1.5;white-space:nowrap}
+  .rail__cd .cd-label{display:block;margin-right:0}
+  .rail__cd b{min-width:1.1em;font-size:15px;color:var(--shu)}
+  .rail .btn{min-height:46px;margin-top:10px;padding:10px 12px;font-size:15px}
+  .float-cta{display:none}
+}
+@media (min-width:1360px){
+  .rail{padding:0 30px}
+  .rail__panel{padding:26px 20px}
+  .rail__shop{font-size:16px;letter-spacing:.15em}
+  .rail__t{margin-top:6px;font-size:22px}
+  .rail__t em{font-size:25px}
+  .rail__d{margin-top:6px;font-size:15px}
+  .rail__nav{margin-top:18px}
+  .rail__nav a{padding:10px 0;font-size:16px}
+  .rail__box{padding:20px 16px}
+  .rail__box+.rail__box{margin-top:14px}
+  .rail__lt{font-size:16px}
+  .rail__pt{font-size:26px}
+  .rail__pt b{font-size:64px}
+  .rail__cd{margin-top:10px;white-space:nowrap}
+  .rail__cd .cd-label{display:inline;margin-right:.5em}
+  .rail__cd b{font-size:18px}
+  .rail .btn{min-height:48px;margin-top:12px;font-size:16px}
+}
+
+@media (min-width:640px){
+  .grid{gap:32px 20px}
+  .fv__stage{height:480px}
+}
+
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important}
+  .js .reveal{opacity:1;transform:none}
+}
